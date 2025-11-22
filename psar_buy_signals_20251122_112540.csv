@@ -1,0 +1,268 @@
+Ticker,Source,Company,Sector,Price,PSAR,Distance %,Day Change %,Vol 1D/Prev,Vol 1D/10D Avg,Div Yield %,P/E,P/S,Mkt Cap ($B)
+PACS,"IBD 50, IBD IPO Leaders, IBD Stock Spotlight","PACS Group, Inc.",Healthcare,27.5,11.73,57.34,5.2,0.29,0.95,0.0,26.19,0.84,4.31
+EXAS,Russell 1000,Exact Sciences Corporation,Healthcare,100.9,68.87,31.74,0.23,0.29,1.55,0.0,-296.76,6.21,19.15
+PACB,Russell 1000,"Pacific Biosciences of California, Inc.",Healthcare,2.22,1.53,31.02,18.09,1.6,2.65,0.0,-3.26,4.34,0.67
+SEPN,IBD IPO Leaders,"Septerna, Inc.",Healthcare,25.56,18.31,28.38,7.53,1.25,0.81,0.0,-43.95,51.91,1.14
+STOK,IBD 50,"Stoke Therapeutics, Inc.",Healthcare,29.34,21.64,26.25,5.05,1.75,1.04,0.0,43.15,8.15,1.68
+ANAB,IBD 50,"AnaptysBio, Inc.",Healthcare,39.61,30.27,23.58,5.18,3.07,1.53,0.0,-6.18,6.54,1.11
+ZYME,IBD 50,Zymeworks Inc.,Healthcare,24.02,18.66,22.3,0.84,1.1,0.64,0.0,-14.3,13.53,1.82
+ARQT,IBD 50,"Arcutis Biotherapeutics, Inc.",Healthcare,29.49,23.24,21.19,7.9,0.9,0.9,0.0,-30.09,11.36,3.61
+JAZZ,Russell 1000,Jazz Pharmaceuticals plc,Healthcare,176.93,139.67,21.06,0.68,0.61,0.48,0.0,8.21,2.59,10.75
+GMED,"IBD 50, IBD Sector Leaders","Globus Medical, Inc.",Healthcare,86.02,68.36,20.53,4.55,1.54,1.05,0.0,27.84,4.19,11.62
+RIGL,IBD 50,"Rigel Pharmaceuticals, Inc.",Healthcare,46.22,37.38,19.12,5.43,0.77,0.7,0.0,7.47,2.97,0.84
+WGS,IBD 50,GeneDx Holdings Corp.,Healthcare,146.55,119.89,18.19,9.29,1.54,1.55,0.0,1221.25,10.53,4.24
+CPRI,Russell 1000,Capri Holdings Limited,Consumer Cyclical,23.89,20.01,16.25,6.6,0.86,1.33,0.0,10.96,0.65,2.85
+COCO,IBD 50,"The Vita Coco Company, Inc.",Consumer Defensive,48.32,40.53,16.12,4.54,2.24,1.05,0.0,42.02,4.52,2.75
+NTRA,IBD 50,"Natera, Inc.",Healthcare,230.63,195.3,15.32,2.25,0.83,1.53,0.0,-190.6,15.04,31.83
+ALB,S&P 500,Albemarle Corporation,Basic Materials,116.82,99.88,14.5,0.34,0.85,1.0,1.39,63.49,2.78,13.75
+CZR,S&P 500,"Caesars Entertainment, Inc.",Consumer Cyclical,21.32,18.25,14.4,7.08,1.84,1.09,0.0,15.91,0.39,4.43
+TMDX,IBD 50,"TransMedics Group, Inc.",Healthcare,130.93,112.53,14.05,5.74,0.83,1.1,0.0,51.55,7.9,4.47
+ONON,Russell 1000,On Holding AG,Consumer Cyclical,41.28,35.76,13.36,-0.34,0.83,0.48,0.0,49.73,4.74,13.63
+CI,S&P 500,The Cigna Group,Healthcare,278.09,240.95,13.35,3.15,0.95,0.84,2.17,12.32,0.28,74.29
+GH,IBD 50,"Guardant Health, Inc.",Healthcare,105.42,91.51,13.2,5.1,0.61,1.21,0.0,-38.9,15.17,13.69
+VFC,Russell 1000,V.F. Corporation,Consumer Cyclical,16.21,14.08,13.14,10.8,1.69,1.91,2.22,67.54,0.66,6.33
+FROG,IBD 50,JFrog Ltd.,Technology,59.22,51.46,13.1,-0.05,0.63,0.63,0.0,89.73,13.94,7.01
+RVLV,Russell 1000,"Revolve Group, Inc.",Consumer Cyclical,23.5,20.48,12.85,6.92,1.85,1.71,0.0,30.52,1.4,1.68
+IDXX,"S&P 500, NASDAQ 100, IBD 50","IDEXX Laboratories, Inc.",Healthcare,725.91,633.69,12.7,5.3,1.27,1.66,0.0,57.48,13.94,58.08
+IONS,Russell 1000,"Ionis Pharmaceuticals, Inc.",Healthcare,76.09,66.83,12.16,4.06,0.65,0.51,0.0,-20.34,12.75,12.32
+REAL,Russell 1000,"The RealReal, Inc.",Consumer Cyclical,13.52,12.0,11.28,3.44,2.11,0.81,0.0,-52.0,2.38,1.58
+BTSG,IBD IPO Leaders,"BrightSpring Health Services, Inc.",Healthcare,34.59,30.7,11.25,5.59,1.17,1.21,0.0,64.06,0.47,6.24
+FICO,S&P 500,Fair Isaac Corporation,Technology,1788.2,1591.49,11.0,3.93,2.14,1.54,0.0,67.56,21.56,42.92
+HG,IBD IPO Leaders,"Hamilton Insurance Group, Ltd.",Financial Services,26.97,24.06,10.79,4.78,2.23,1.8,0.0,6.39,0.98,2.68
+AU,"IBD 50, IBD Big Cap 20, IBD Stock Spotlight",AngloGold Ashanti plc,Basic Materials,79.81,71.33,10.63,0.85,1.25,1.05,3.16,17.5,4.7,40.3
+WHR,S&P 500,Whirlpool Corporation,Consumer Cyclical,73.4,65.62,10.6,5.84,1.0,1.05,4.9,6.35,0.26,4.12
+TECH,"S&P 500, Russell 1000",Bio-Techne Corporation,Healthcare,61.53,55.05,10.53,4.77,1.3,1.03,52.0,125.57,7.88,9.59
+TARS,IBD 50,"Tarsus Pharmaceuticals, Inc.",Healthcare,79.66,71.33,10.46,3.48,1.06,1.09,0.0,-36.88,9.24,3.38
+AKAM,S&P 500,"Akamai Technologies, Inc.",Technology,89.01,79.7,10.46,1.87,1.09,0.89,0.0,26.1,3.1,12.81
+TPR,S&P 500,"Tapestry, Inc.",Consumer Cyclical,105.24,94.5,10.2,2.99,1.06,1.07,1.52,80.95,3.02,21.79
+COLM,Russell 1000,Columbia Sportswear Company,Consumer Cyclical,53.35,48.01,10.0,6.98,1.03,1.04,2.25,16.12,0.85,2.92
+CROX,Russell 1000,"Crocs, Inc.",Consumer Cyclical,81.44,73.64,9.58,3.73,1.05,0.72,0.0,28.28,1.09,4.45
+ORLA,IBD Sector Leaders,Orla Mining Ltd.,Basic Materials,11.59,10.49,9.48,-1.7,0.75,0.7,0.0,72.44,5.1,3.94
+AXSM,IBD 50,"Axsome Therapeutics, Inc.",Healthcare,149.44,135.53,9.31,4.28,0.65,0.86,0.0,-69.19,13.42,7.53
+ROST,"S&P 500, NASDAQ 100","Ross Stores, Inc.",Consumer Cyclical,174.0,157.86,9.28,8.41,1.6,2.4,93.0,27.19,2.58,56.91
+REGN,"S&P 500, NASDAQ 100, Russell 1000","Regeneron Pharmaceuticals, Inc.",Healthcare,755.9,686.75,9.15,2.56,0.62,1.1,47.0,18.11,5.62,80.12
+VRSK,"S&P 500, NASDAQ 100","Verisk Analytics, Inc.",Industrials,223.16,203.04,9.02,0.58,1.15,1.21,81.0,34.39,10.29,31.18
+EPAM,S&P 500,"EPAM Systems, Inc.",Technology,180.98,164.7,9.0,1.32,0.91,0.79,0.0,27.63,1.9,10.08
+UTHR,Russell 1000,United Therapeutics Corporation,Healthcare,474.82,432.25,8.97,0.02,1.06,0.96,0.0,18.0,6.86,21.47
+AEO,Russell 1000,"American Eagle Outfitters, Inc.",Consumer Cyclical,18.55,16.9,8.87,5.76,0.95,1.23,2.7,18.19,0.61,3.21
+PCAR,"S&P 500, NASDAQ 100",PACCAR Inc,Industrials,102.99,93.97,8.76,5.52,1.38,1.74,1.28,20.19,1.83,54.09
+AMAT,NASDAQ 100,"Applied Materials, Inc.",Technology,224.01,205.14,8.43,1.72,0.93,0.89,82.0,25.84,6.29,178.45
+WM,S&P 500,"Waste Management, Inc.",Industrials,216.62,198.42,8.4,-0.08,0.86,0.97,1.52,34.11,3.52,87.27
+GOOGL,"S&P 500, NASDAQ 100, IBD 50",Alphabet Inc.,Communication Services,299.66,274.51,8.39,3.53,1.19,1.68,28.0,29.58,9.42,3629.52
+GEHC,"S&P 500, NASDAQ 100",GE HealthCare Technologies Inc.,Healthcare,76.45,70.14,8.25,2.27,1.01,1.77,18.0,15.83,1.72,34.9
+BALL,S&P 500,Ball Corporation,Consumer Cyclical,49.87,45.75,8.25,4.09,1.28,1.21,1.6,19.4,1.07,13.57
+DHI,S&P 500,"D.R. Horton, Inc.",Consumer Cyclical,146.71,134.74,8.16,6.84,2.32,1.92,1.23,12.67,1.28,43.74
+GOOG,NASDAQ 100,Alphabet Inc.,Communication Services,299.65,275.19,8.16,3.33,1.25,1.6,28.0,29.58,9.38,3617.32
+WAT,S&P 500,Waters Corporation,Healthcare,393.99,362.03,8.11,4.06,1.65,1.11,0.0,36.25,7.55,23.46
+BDX,S&P 500,"Becton, Dickinson and Company",Healthcare,192.72,177.39,7.96,1.66,1.16,1.07,2.18,33.11,2.53,55.24
+BILL,Russell 1000,"BILL Holdings, Inc.",Technology,48.19,44.42,7.81,2.44,0.84,0.91,0.0,23.28,3.23,4.84
+IR,S&P 500,Ingersoll Rand Inc.,Industrials,78.54,72.45,7.75,5.37,0.92,1.28,10.0,58.18,4.19,31.22
+SHOP,Russell 1000,Shopify Inc.,Technology,147.8,136.55,7.61,2.24,0.76,1.02,0.0,108.68,17.99,192.41
+DGX,S&P 500,Quest Diagnostics Incorporated,Healthcare,191.25,176.86,7.52,1.94,1.6,1.42,1.67,22.47,1.97,21.39
+HCA,S&P 500,"HCA Healthcare, Inc.",Healthcare,491.0,454.13,7.51,3.09,1.69,1.45,59.0,18.97,1.54,114.89
+KVUE,S&P 500,Kenvue Inc.,Consumer Defensive,16.64,15.39,7.48,3.03,1.72,1.24,4.99,22.19,2.13,31.93
+DKNG,Russell 1000,DraftKings Inc.,Consumer Cyclical,29.99,27.75,7.47,3.41,1.33,0.9,0.0,52.61,2.74,14.93
+TVTX,IBD 50,"Travere Therapeutics, Inc.",Healthcare,34.69,32.1,7.46,-0.12,1.04,1.02,0.0,-28.43,7.12,3.1
+AN,Russell 1000,"AutoNation, Inc.",Consumer Cyclical,206.97,191.71,7.37,4.39,0.76,0.92,0.0,12.2,0.27,7.55
+NUE,S&P 500,Nucor Corporation,Basic Materials,152.35,141.18,7.33,3.5,1.09,1.12,1.44,21.43,1.09,34.87
+ZBH,S&P 500,"Zimmer Biomet Holdings, Inc.",Healthcare,92.18,85.43,7.32,3.49,1.47,1.19,1.04,22.87,2.28,18.27
+RCL,S&P 500,Royal Caribbean Cruises Ltd.,Consumer Cyclical,264.09,244.83,7.29,4.5,1.54,1.34,1.51,17.76,4.13,72.02
+CTSH,"S&P 500, NASDAQ 100",Cognizant Technology Solutions Corporati,Technology,75.98,70.45,7.28,5.02,1.68,1.8,1.63,17.59,1.78,37.11
+PHM,S&P 500,"PulteGroup, Inc.",Consumer Cyclical,120.32,111.65,7.21,5.22,1.62,1.42,86.0,9.28,1.35,23.74
+BLDR,S&P 500,"Builders FirstSource, Inc.",Industrials,101.62,94.35,7.15,7.14,1.84,1.62,0.0,19.28,0.72,11.24
+URBN,Russell 1000,"Urban Outfitters, Inc.",Consumer Cyclical,64.11,59.54,7.13,4.82,1.29,1.45,0.0,12.57,0.99,5.75
+ASND,IBD 50,Ascendis Pharma A/S,Healthcare,210.49,195.57,7.09,0.45,1.76,0.8,0.0,-53.29,19.89,12.86
+HPQ,S&P 500,HP Inc.,Technology,23.96,22.27,7.05,5.97,1.24,1.39,4.83,8.71,0.41,22.5
+AVB,S&P 500,"AvalonBay Communities, Inc.",Real Estate,180.68,167.94,7.05,2.06,1.02,1.25,3.87,22.03,8.39,25.73
+BIIB,"S&P 500, NASDAQ 100, Russell 1000",Biogen Inc.,Healthcare,175.3,162.99,7.02,4.23,1.18,1.11,0.0,15.98,2.55,25.72
+MKC,S&P 500,"McCormick & Company, Incorporated",Consumer Defensive,68.16,63.41,6.97,1.01,1.28,1.1,2.82,23.67,2.69,18.29
+MCK,S&P 500,McKesson Corporation,Healthcare,866.03,805.67,6.97,1.95,1.23,1.01,38.0,27.1,0.28,107.72
+CNC,S&P 500,Centene Corporation,Healthcare,36.5,33.96,6.95,4.79,0.95,0.87,0.0,5.18,0.11,17.94
+FDS,S&P 500,FactSet Research Systems Inc.,Financial Services,277.02,258.07,6.84,1.45,1.48,1.24,1.59,17.83,4.46,10.37
+SYF,S&P 500,Synchrony Financial,Financial Services,74.62,69.51,6.84,3.28,0.74,1.04,1.61,8.18,2.88,27.76
+RL,"S&P 500, IBD 50",Ralph Lauren Corporation,Consumer Cyclical,339.88,316.98,6.74,3.95,1.58,1.44,1.07,25.12,2.72,20.61
+CPT,S&P 500,Camden Property Trust,Real Estate,105.23,98.31,6.57,1.42,1.07,1.22,3.99,42.6,7.12,11.24
+LOW,S&P 500,"Lowe's Companies, Inc.",Consumer Cyclical,234.29,219.08,6.49,2.57,1.28,1.44,2.05,19.38,1.56,131.4
+HSY,S&P 500,The Hershey Company,Consumer Defensive,186.0,173.98,6.47,1.83,1.24,0.96,2.95,27.76,3.28,37.72
+PM,S&P 500,Philip Morris International Inc.,Consumer Defensive,155.24,145.21,6.46,-0.26,1.69,1.44,3.79,22.18,6.04,241.65
+LH,S&P 500,Labcorp Holdings Inc.,Healthcare,265.64,248.47,6.46,1.59,2.21,0.98,1.08,26.04,1.6,22.07
+ABBV,S&P 500,AbbVie Inc.,Healthcare,236.28,221.05,6.45,2.98,1.86,1.28,2.93,179.0,7.0,417.6
+MTD,S&P 500,Mettler-Toledo International Inc.,Healthcare,1452.35,1359.57,6.39,3.78,3.03,2.03,0.0,36.24,7.59,29.92
+HSIC,S&P 500,"Henry Schein, Inc.",Healthcare,73.4,68.73,6.36,3.12,1.54,1.13,0.0,23.15,0.69,8.9
+JKHY,S&P 500,"Jack Henry & Associates, Inc.",Technology,170.8,159.94,6.36,1.81,0.74,0.91,1.36,25.96,5.13,12.41
+MAS,S&P 500,Masco Corporation,Industrials,62.24,58.29,6.35,3.56,1.1,1.32,1.99,15.92,1.72,13.03
+DHR,S&P 500,Danaher Corporation,Healthcare,227.39,212.96,6.34,2.34,1.06,0.79,56.0,46.69,6.71,162.82
+CBRE,S&P 500,"CBRE Group, Inc.",Real Estate,156.79,146.88,6.32,3.44,0.96,1.46,0.0,38.71,1.19,46.66
+T,S&P 500,AT&T Inc.,Communication Services,25.93,24.29,6.31,1.61,1.32,1.34,4.28,8.45,1.48,183.83
+ZG,Russell 1000,"Zillow Group, Inc.",Communication Services,69.98,65.57,6.3,6.5,1.48,1.46,0.0,37.42,7.07,17.56
+AMCR,S&P 500,Amcor plc,Consumer Cyclical,8.5,7.97,6.2,1.67,1.55,1.32,6.12,28.33,1.13,19.62
+RSG,S&P 500,"Republic Services, Inc.",Industrials,219.0,205.44,6.19,0.26,1.26,1.44,1.14,32.59,4.14,68.38
+IP,S&P 500,International Paper Company,Consumer Cyclical,37.67,35.35,6.15,5.81,1.27,1.23,4.91,12.56,0.82,19.89
+LYB,S&P 500,LyondellBasell Industries N.V.,Basic Materials,44.8,42.05,6.15,5.29,1.1,1.19,0.12,5.2,0.38,14.42
+LAD,Russell 1000,"Lithia Motors, Inc.",Consumer Cyclical,302.47,283.97,6.12,5.21,0.82,0.9,73.0,8.74,0.2,7.33
+DECK,Russell 1000,Deckers Outdoor Corporation,Consumer Cyclical,85.13,79.94,6.1,4.48,1.58,1.27,0.0,12.65,2.41,12.63
+Z,Russell 1000,"Zillow Group, Inc.",Communication Services,71.17,66.86,6.06,6.21,1.15,1.25,0.0,36.31,6.94,17.23
+KRYS,"IBD 50, IBD Stock Spotlight","Krystal Biotech, Inc.",Healthcare,212.02,199.2,6.05,3.82,2.02,1.28,0.0,31.74,16.48,6.15
+MRK,S&P 500,"Merck & Co., Inc.",Healthcare,97.76,91.9,5.99,2.94,1.84,1.4,3.48,12.93,3.8,244.18
+PAG,Russell 1000,"Penske Automotive Group, Inc.",Consumer Cyclical,160.63,151.04,5.97,3.07,1.11,1.36,3.44,11.31,0.35,10.61
+WMT,S&P 500,Walmart Inc.,Consumer Defensive,105.32,99.06,5.94,-1.67,0.82,1.81,89.0,36.83,1.2,840.5
+DE,S&P 500,Deere & Company,Industrials,487.24,458.51,5.9,2.29,1.19,1.48,1.33,25.44,2.98,131.72
+CAG,S&P 500,"Conagra Brands, Inc.",Consumer Defensive,17.77,16.72,5.9,2.24,1.74,1.46,7.88,10.04,0.74,8.5
+IEX,S&P 500,IDEX Corporation,Industrials,170.65,160.6,5.89,4.69,1.63,1.62,1.66,27.04,3.76,12.85
+YUM,S&P 500,"Yum! Brands, Inc.",Consumer Cyclical,152.98,143.99,5.87,2.53,1.8,1.28,1.86,29.88,5.27,42.48
+MNST,"S&P 500, NASDAQ 100, IBD 50",Monster Beverage Corporation,Consumer Defensive,72.04,67.85,5.81,-0.25,1.0,0.92,0.0,40.93,8.83,70.38
+TIGO,IBD Stock Spotlight,Millicom International Cellular S.A.,Communication Services,52.61,49.55,5.81,1.04,0.71,0.69,5.7,8.07,1.57,8.79
+CMG,S&P 500,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,31.63,29.79,5.81,4.22,1.02,0.89,0.0,27.99,3.6,42.41
+USB,S&P 500,U.S. Bancorp,Financial Services,47.78,45.02,5.78,2.77,0.96,1.14,4.35,10.93,2.86,74.35
+MDT,S&P 500,Medtronic plc,Healthcare,101.2,95.35,5.78,1.86,1.69,1.19,2.81,27.43,3.73,129.8
+MOH,S&P 500,"Molina Healthcare, Inc.",Healthcare,141.56,133.4,5.76,5.24,1.31,1.2,0.0,8.72,0.18,7.67
+ACN,S&P 500,Accenture plc,Technology,251.85,237.43,5.73,4.59,2.03,1.72,2.59,20.75,2.25,156.87
+AMGN,"S&P 500, NASDAQ 100",Amgen Inc.,Healthcare,337.54,318.24,5.72,1.15,1.3,1.34,2.82,26.11,5.05,181.76
+EFX,S&P 500,Equifax Inc.,Industrials,213.73,201.56,5.69,3.43,1.18,1.27,94.0,40.33,4.43,26.33
+ECL,S&P 500,Ecolab Inc.,Basic Materials,267.07,251.96,5.66,2.04,1.13,1.46,97.0,38.48,4.77,75.75
+AWK,S&P 500,"American Water Works Company, Inc.",Utilities,132.74,125.27,5.63,3.6,1.77,1.78,2.49,23.33,5.11,25.9
+IFF,S&P 500,International Flavors & Fragrances Inc.,Basic Materials,67.45,63.67,5.61,4.48,0.91,1.0,2.37,14.63,1.56,17.29
+SHW,S&P 500,The Sherwin-Williams Company,Basic Materials,337.06,318.22,5.59,2.76,0.83,1.11,94.0,32.88,3.61,84.04
+KDP,"S&P 500, NASDAQ 100",Keurig Dr Pepper Inc.,Consumer Defensive,27.74,26.2,5.55,1.95,1.05,0.9,3.32,23.91,2.33,37.69
+GNRC,S&P 500,Generac Holdings Inc.,Industrials,146.04,137.95,5.54,4.15,1.02,1.0,0.0,27.87,1.97,8.57
+UHS,IBD 50,"Universal Health Services, Inc.",Healthcare,231.92,219.12,5.52,2.9,0.67,0.98,34.0,11.04,0.87,14.76
+KHC,NASDAQ 100,The Kraft Heinz Company,Consumer Defensive,25.29,23.9,5.5,1.24,0.79,0.76,6.33,8.24,1.19,29.93
+CLX,S&P 500,The Clorox Company,Consumer Defensive,103.92,98.2,5.5,3.85,1.54,1.77,4.77,16.31,1.87,12.68
+ABG,Russell 1000,"Asbury Automotive Group, Inc.",Consumer Cyclical,222.93,210.67,5.5,5.68,0.82,1.2,0.0,7.82,0.25,4.38
+ICE,S&P 500,"Intercontinental Exchange, Inc.",Financial Services,154.43,145.95,5.49,1.83,1.11,1.31,1.24,28.08,9.07,88.4
+CVNA,Russell 1000,Carvana Co.,Consumer Cyclical,309.88,292.97,5.46,-1.08,1.04,1.29,0.0,70.43,3.68,67.18
+CCL,S&P 500,Carnival Corporation & plc,Consumer Cyclical,26.56,25.12,5.42,4.9,0.82,1.03,0.0,13.69,1.37,36.01
+PPG,S&P 500,"PPG Industries, Inc.",Basic Materials,98.7,93.39,5.38,3.68,1.66,1.78,2.88,17.66,1.42,22.28
+AZO,S&P 500,"AutoZone, Inc.",Consumer Cyclical,3897.88,3689.13,5.36,1.25,1.0,1.11,0.0,26.88,3.43,64.96
+LUV,S&P 500,Southwest Airlines Co.,Industrials,32.8,31.05,5.33,5.26,0.91,0.97,2.2,52.06,0.63,17.23
+CL,S&P 500,Colgate-Palmolive Company,Consumer Defensive,80.93,76.62,5.33,2.62,1.28,1.2,2.57,22.67,3.25,65.41
+MAR,"S&P 500, NASDAQ 100","Marriott International, Inc.",Consumer Cyclical,295.84,280.3,5.25,4.77,1.96,1.62,91.0,31.24,11.68,80.31
+PNC,S&P 500,"The PNC Financial Services Group, Inc.",Financial Services,186.99,177.28,5.19,1.88,0.88,1.25,3.64,12.08,3.37,73.48
+PRU,S&P 500,"Prudential Financial, Inc.",Financial Services,106.75,101.22,5.18,2.53,1.66,1.44,5.06,14.62,0.65,37.57
+VRSN,S&P 500,"VeriSign, Inc.",Technology,251.42,238.39,5.18,1.21,0.5,1.19,1.23,29.34,14.44,23.48
+IPG,S&P 500,"The Interpublic Group of Companies, Inc.",Communication Services,25.72,24.39,5.17,4.77,0.87,0.97,5.13,17.62,1.08,9.42
+FTV,S&P 500,Fortive Corporation,Technology,52.82,50.09,5.17,3.89,1.14,1.24,45.0,20.8,2.85,17.87
+AZN,IBD 50,AstraZeneca PLC,Healthcare,91.0,86.36,5.1,2.62,1.26,1.35,1.72,30.23,4.85,282.15
+REG,S&P 500,Regency Centers Corporation,Real Estate,70.87,67.27,5.08,2.1,1.11,1.21,4.26,32.51,8.27,13.04
+JNJ,S&P 500,Johnson & Johnson,Healthcare,203.9,193.63,5.04,0.41,1.24,1.28,2.55,19.68,5.33,491.26
+OMC,S&P 500,Omnicom Group Inc.,Communication Services,74.87,71.11,5.02,4.7,1.21,1.2,3.74,11.04,0.9,14.5
+STZ,S&P 500,"Constellation Brands, Inc.",Consumer Defensive,133.66,126.99,4.99,2.46,1.4,1.22,3.05,19.46,2.42,23.27
+UDR,S&P 500,"UDR, Inc.",Real Estate,35.59,33.81,4.99,2.62,1.12,1.01,4.83,80.89,7.69,13.4
+KO,S&P 500,The Coca-Cola Company,Consumer Defensive,72.95,69.33,4.96,2.44,1.72,1.72,2.8,24.16,6.59,313.95
+LLY,"S&P 500, IBD 50, IBD Big Cap 20, IBD Stock Spotlight, IBD Sector Leaders",Eli Lilly and Company,Healthcare,1059.7,1007.4,4.94,1.57,1.36,1.01,57.0,51.82,15.99,949.98
+BMRN,Russell 1000,BioMarin Pharmaceutical Inc.,Healthcare,54.69,51.99,4.94,4.21,1.41,1.36,0.0,20.33,3.4,10.51
+CHTR,"S&P 500, NASDAQ 100","Charter Communications, Inc.",Communication Services,203.0,193.0,4.93,4.26,1.34,1.15,0.0,5.63,0.5,27.73
+NVR,S&P 500,"NVR, Inc.",Consumer Cyclical,7388.82,7030.0,4.86,3.15,1.06,0.81,0.0,16.23,1.93,20.42
+IQV,S&P 500,IQVIA Holdings Inc.,Healthcare,224.9,213.99,4.85,3.59,1.48,1.05,0.0,30.98,2.41,38.3
+ILMN,"NASDAQ 100, Russell 1000","Illumina, Inc.",Healthcare,123.85,117.86,4.84,3.85,0.98,1.37,0.0,27.77,4.44,19.04
+BIRK,Russell 1000,Birkenstock Holding plc,Consumer Cyclical,41.04,39.07,4.81,0.96,1.47,1.22,0.0,21.71,3.72,7.55
+CMCSA,"S&P 500, NASDAQ 100",Comcast Corporation,Communication Services,27.35,26.04,4.79,2.7,1.28,0.9,4.83,4.54,0.82,100.98
+KGC,"IBD 50, IBD Big Cap 20, IBD Sector Leaders",Kinross Gold Corporation,Basic Materials,24.39,23.22,4.78,0.7,0.85,0.81,57.0,17.06,4.63,29.82
+PH,S&P 500,Parker-Hannifin Corporation,Industrials,839.57,799.53,4.77,2.46,0.95,0.92,86.0,29.94,5.3,106.24
+MTB,S&P 500,M&T Bank Corporation,Financial Services,188.6,179.75,4.69,3.2,1.45,1.34,3.18,11.64,3.25,29.47
+CPB,S&P 500,The Campbell's Company,Consumer Defensive,31.66,30.19,4.64,2.79,1.86,1.05,4.93,15.75,0.92,9.43
+MAA,S&P 500,"Mid-America Apartment Communities, Inc.",Real Estate,133.61,127.43,4.62,2.09,1.18,1.61,4.54,28.31,7.28,16.04
+HBAN,S&P 500,Huntington Bancshares Incorporated,Financial Services,15.88,15.16,4.54,3.66,1.12,1.25,3.9,11.1,3.32,24.89
+LW,S&P 500,"Lamb Weston Holdings, Inc.",Consumer Defensive,57.68,55.08,4.51,3.76,1.57,0.99,2.57,27.73,1.24,8.04
+BBY,S&P 500,"Best Buy Co., Inc.",Consumer Cyclical,76.45,73.01,4.5,3.62,1.35,1.32,4.97,21.06,0.39,16.16
+FFIV,S&P 500,"F5, Inc.",Technology,234.29,223.76,4.49,3.75,2.25,2.72,0.0,19.86,4.38,13.51
+STE,S&P 500,STERIS plc,Healthcare,263.29,251.47,4.49,2.46,1.57,1.32,96.0,37.72,4.55,25.93
+PG,S&P 500,The Procter & Gamble Company,Consumer Defensive,150.92,144.18,4.47,1.84,1.33,1.33,2.8,22.03,4.16,353.23
+TJX,S&P 500,"The TJX Companies, Inc.",Consumer Cyclical,151.43,144.66,4.47,2.27,1.12,1.44,1.12,33.43,2.86,168.94
+CSCO,"S&P 500, NASDAQ 100","Cisco Systems, Inc.",Technology,76.1,72.72,4.44,0.87,0.89,0.74,2.16,29.38,5.21,300.68
+BKR,"S&P 500, NASDAQ 100",Baker Hughes Company,Energy,48.88,46.72,4.42,1.69,1.02,1.2,1.88,16.86,1.74,48.23
+INTU,"S&P 500, NASDAQ 100",Intuit Inc.,Technology,663.15,634.09,4.38,4.03,1.51,2.01,65.0,45.45,9.51,184.89
+ESS,S&P 500,"Essex Property Trust, Inc.",Real Estate,261.2,249.81,4.36,2.14,0.86,0.89,3.94,19.88,9.41,18.04
+WBD,"S&P 500, NASDAQ 100","Warner Bros. Discovery, Inc.",Communication Services,23.17,22.16,4.36,1.27,0.82,0.98,0.0,121.95,1.52,57.41
+POOL,S&P 500,Pool Corporation,Industrials,239.98,229.63,4.31,4.24,1.13,1.09,2.08,21.88,1.69,8.96
+TDG,S&P 500,TransDigm Group Incorporated,Industrials,1347.22,1290.46,4.21,1.46,1.11,0.79,0.0,42.02,8.6,75.92
+ARGX,"IBD 50, IBD Stock Spotlight",argenx SE,Healthcare,918.92,880.64,4.17,0.05,1.21,0.92,0.0,39.24,15.54,57.23
+AGI,IBD Stock Spotlight,Alamos Gold Inc.,Basic Materials,32.63,31.29,4.11,1.12,0.77,0.89,31.0,25.49,8.53,13.73
+D,S&P 500,"Dominion Energy, Inc.",Utilities,61.47,58.96,4.09,1.05,1.12,1.16,4.34,20.09,3.32,52.49
+TFC,S&P 500,Truist Financial Corporation,Financial Services,45.48,43.62,4.08,2.43,1.12,1.18,4.57,12.19,3.21,58.64
+HLT,S&P 500,Hilton Worldwide Holdings Inc.,Consumer Cyclical,274.48,263.33,4.06,3.9,1.94,1.46,22.0,39.84,13.26,64.56
+VZ,S&P 500,Verizon Communications Inc.,Communication Services,41.23,39.57,4.02,1.15,1.0,1.25,6.69,8.79,1.26,173.84
+HRL,S&P 500,Hormel Foods Corporation,Consumer Defensive,22.69,21.79,3.97,1.66,2.45,1.91,5.11,16.56,1.03,12.48
+FANG,"S&P 500, NASDAQ 100","Diamondback Energy, Inc.",Energy,146.44,140.64,3.96,0.13,0.95,1.17,2.73,10.29,2.9,42.39
+EIX,S&P 500,Edison International,Utilities,58.58,56.3,3.9,0.86,1.14,1.75,5.65,7.68,1.25,22.54
+MMM,S&P 500,3M Company,Industrials,168.09,161.72,3.79,2.11,0.96,1.12,1.74,26.81,3.61,89.53
+APD,S&P 500,"Air Products and Chemicals, Inc.",Basic Materials,257.37,247.66,3.77,2.5,1.54,1.55,2.78,18.16,4.76,57.29
+ORLY,"S&P 500, NASDAQ 100","O'Reilly Automotive, Inc.",Consumer Cyclical,100.43,96.65,3.76,1.43,1.49,1.42,0.0,34.87,4.87,84.97
+HST,S&P 500,"Host Hotels & Resorts, Inc.",Real Estate,17.42,16.77,3.73,3.63,1.19,1.02,4.59,16.43,2.04,12.13
+B,"IBD 50, IBD Big Cap 20",B,Basic Materials,36.55,35.19,3.72,1.53,0.89,0.71,1.92,17.57,4.28,62.49
+CCEP,NASDAQ 100,Coca-Cola Europacific Partners PLC,Consumer Defensive,90.93,87.64,3.62,1.95,1.03,0.91,2.59,23.56,1.97,41.08
+ITW,S&P 500,Illinois Tool Works Inc.,Industrials,247.77,238.82,3.61,2.77,1.1,1.44,2.6,24.03,4.55,72.22
+RMD,S&P 500,ResMed Inc.,Healthcare,250.75,241.81,3.57,2.8,1.06,1.06,96.0,25.64,6.96,36.6
+ROK,S&P 500,"Rockwell Automation, Inc.",Industrials,378.73,365.23,3.56,2.72,1.13,1.34,1.46,49.25,5.1,42.58
+SYK,S&P 500,Stryker Corporation,Healthcare,368.27,355.32,3.52,2.16,1.06,0.79,91.0,48.33,5.78,140.84
+PLD,S&P 500,"Prologis, Inc.",Real Estate,125.79,121.4,3.49,2.17,1.2,1.04,3.21,36.67,12.84,116.84
+EXPD,S&P 500,"Expeditors International of Washington, ",Industrials,143.21,138.22,3.48,3.55,1.72,1.11,1.08,23.32,1.74,19.44
+FE,S&P 500,FirstEnergy Corp.,Utilities,46.89,45.27,3.46,0.69,1.06,1.23,3.8,20.39,1.9,27.09
+SPG,S&P 500,"Simon Property Group, Inc.",Real Estate,183.08,176.84,3.41,1.67,1.12,1.08,4.81,26.65,11.22,69.06
+FRT,S&P 500,Federal Realty Investment Trust,Real Estate,97.97,94.65,3.39,1.78,1.31,1.11,4.61,24.87,6.76,8.5
+ELV,S&P 500,"Elevance Health, Inc.",Healthcare,321.73,311.04,3.32,2.47,1.05,0.74,2.13,13.11,0.37,72.45
+MCD,S&P 500,McDonald's Corporation,Consumer Cyclical,309.35,299.14,3.3,1.71,0.8,1.13,2.41,26.4,8.41,220.75
+GPC,S&P 500,Genuine Parts Company,Consumer Cyclical,128.56,124.32,3.3,2.82,1.27,1.05,3.2,22.13,0.74,17.88
+CARG,Russell 1000,"CarGurus, Inc.",Consumer Cyclical,34.6,33.48,3.25,2.03,1.14,0.95,0.0,23.38,3.71,3.43
+VTRS,S&P 500,Viatris Inc.,Healthcare,10.46,10.12,3.22,2.65,1.03,1.04,4.58,3.92,0.85,12.08
+GMAB,IBD Stock Spotlight,Genmab A/S,Healthcare,30.45,29.47,3.22,1.36,0.9,0.75,0.0,13.36,4.88,18.76
+TTWO,"S&P 500, NASDAQ 100","Take-Two Interactive Software, Inc.",Communication Services,235.47,227.92,3.21,0.04,1.02,0.96,0.0,30.03,7.0,43.51
+NDAQ,S&P 500,"Nasdaq, Inc.",Financial Services,87.66,84.86,3.2,0.77,0.8,1.12,1.23,31.31,6.16,50.3
+CEG,"S&P 500, NASDAQ 100",Constellation Energy Corporation,Utilities,338.11,327.51,3.13,-2.22,0.67,1.03,46.0,38.77,4.25,105.63
+PAYX,"S&P 500, NASDAQ 100","Paychex, Inc.",Technology,111.46,108.0,3.1,2.77,1.96,1.61,3.88,24.99,6.92,40.11
+GILD,"S&P 500, NASDAQ 100","Gilead Sciences, Inc.",Healthcare,126.64,122.73,3.09,1.32,1.05,1.35,2.5,19.6,5.4,157.14
+TSN,S&P 500,"Tyson Foods, Inc.",Consumer Defensive,53.67,52.06,3.0,1.82,1.06,0.98,3.8,40.35,0.35,18.95
+INSM,IBD 50,Insmed Incorporated,Healthcare,198.76,192.82,2.99,-0.44,1.13,1.25,0.0,-46.99,94.83,42.39
+SYY,S&P 500,Sysco Corporation,Consumer Defensive,76.63,74.4,2.91,1.52,1.21,1.19,2.82,20.54,0.45,36.7
+LNT,S&P 500,Alliant Energy Corporation,Utilities,68.27,66.31,2.87,1.19,0.85,1.13,2.97,21.47,4.11,17.55
+UNP,S&P 500,Union Pacific Corporation,Industrials,226.22,219.89,2.8,2.26,0.91,1.12,2.44,19.19,5.47,134.18
+ALL,S&P 500,The Allstate Corporation,Financial Services,214.32,208.34,2.79,1.22,0.92,1.05,1.87,6.95,0.84,56.47
+BRO,S&P 500,"Brown & Brown, Inc.",Financial Services,80.32,78.09,2.78,0.88,0.84,0.92,82.0,24.34,5.13,27.42
+CAT,S&P 500,Caterpillar Inc.,Industrials,550.43,535.21,2.77,0.79,0.91,1.21,1.1,28.24,4.0,258.88
+PGR,S&P 500,The Progressive Corporation,Financial Services,226.91,220.8,2.69,0.4,1.22,1.09,2.16,12.45,1.56,133.06
+DVN,S&P 500,Devon Energy Corporation,Energy,35.65,34.71,2.64,1.39,1.06,1.26,2.69,8.41,1.37,22.63
+TRGP,S&P 500,Targa Resources Corp.,Energy,170.54,166.18,2.56,0.2,0.69,1.03,2.35,22.98,2.11,36.7
+AVGO,"S&P 500, NASDAQ 100",Broadcom Inc.,Technology,340.2,331.53,2.55,-1.91,1.05,1.48,69.0,87.01,26.81,1606.55
+HOLX,S&P 500,"Hologic, Inc.",Healthcare,74.36,72.47,2.54,0.32,1.11,1.18,0.0,29.86,4.04,16.58
+MO,S&P 500,"Altria Group, Inc.",Consumer Defensive,58.19,56.72,2.53,0.02,1.54,1.18,7.29,11.1,4.85,97.75
+EXR,S&P 500,Extra Space Storage Inc.,Real Estate,131.46,128.17,2.5,2.06,0.77,0.98,4.93,29.41,8.51,29.13
+CTVA,S&P 500,"Corteva, Inc.",Basic Materials,65.54,63.91,2.49,1.8,0.87,1.41,1.1,26.53,2.55,44.51
+DG,S&P 500,Dollar General Corporation,Consumer Defensive,101.7,99.2,2.45,1.41,1.19,1.03,2.32,18.83,0.54,22.38
+ADP,"S&P 500, NASDAQ 100","Automatic Data Processing, Inc.",Technology,253.12,247.18,2.35,1.63,0.98,1.08,2.69,25.01,4.91,102.54
+KMI,S&P 500,"Kinder Morgan, Inc.",Energy,26.98,26.35,2.34,0.97,0.78,1.0,4.34,22.11,3.66,60.02
+WRB,S&P 500,W. R. Berkley Corporation,Financial Services,78.1,76.27,2.34,1.03,1.09,0.93,46.0,16.41,2.03,29.68
+VTR,S&P 500,"Ventas, Inc.",Real Estate,79.24,77.41,2.31,-0.68,1.26,1.32,2.42,149.51,6.71,37.22
+EA,"S&P 500, NASDAQ 100",Electronic Arts Inc.,Communication Services,200.69,196.22,2.23,-0.21,2.14,1.73,38.0,58.51,6.89,50.19
+FAST,"S&P 500, NASDAQ 100",Fastenal Company,Industrials,39.91,39.03,2.2,1.94,1.16,1.17,2.2,37.3,5.73,45.82
+CAH,S&P 500,"Cardinal Health, Inc.",Healthcare,209.48,204.99,2.15,0.76,1.2,1.3,98.0,31.64,0.21,49.77
+NOC,S&P 500,Northrop Grumman Corporation,Industrials,566.7,554.54,2.15,-0.11,1.37,1.13,1.63,20.41,1.98,81.14
+FOX,S&P 500,Fox Corporation,Communication Services,59.14,57.89,2.12,0.84,1.15,0.9,95.0,13.29,1.69,27.85
+ATO,S&P 500,Atmos Energy Corporation,Utilities,175.16,171.57,2.05,0.22,1.94,1.68,2.28,23.48,6.02,28.32
+EXEL,Russell 1000,"Exelixis, Inc.",Healthcare,42.51,41.65,2.02,1.75,1.21,1.11,0.0,17.86,5.0,11.44
+KR,S&P 500,The Kroger Co.,Consumer Defensive,66.06,64.79,1.93,0.24,0.89,1.14,2.12,16.77,0.3,43.78
+VRTX,"S&P 500, NASDAQ 100, Russell 1000",Vertex Pharmaceuticals Incorporated,Healthcare,426.76,418.53,1.93,1.05,1.61,1.4,0.0,30.03,9.33,109.42
+ROP,S&P 500,"Roper Technologies, Inc.",Technology,443.75,435.42,1.88,0.66,1.4,1.23,82.0,30.58,6.19,47.76
+WEC,S&P 500,"WEC Energy Group, Inc.",Utilities,111.14,109.06,1.87,0.44,1.2,1.14,3.21,21.05,3.79,36.15
+CB,S&P 500,Chubb Limited,Financial Services,298.29,292.78,1.85,0.66,1.33,1.38,1.3,12.47,2.02,118.93
+XOM,S&P 500,Exxon Mobil Corporation,Energy,117.08,114.95,1.82,0.05,1.09,1.01,3.52,17.02,1.53,499.14
+CNP,S&P 500,"CenterPoint Energy, Inc.",Utilities,39.56,38.84,1.82,-0.08,0.68,1.19,2.22,25.04,2.83,25.83
+PEP,"S&P 500, NASDAQ 100","PepsiCo, Inc.",Consumer Defensive,146.33,143.71,1.79,0.16,1.15,1.08,3.89,27.87,2.17,200.34
+ACGL,S&P 500,Arch Capital Group Ltd.,Financial Services,92.46,90.86,1.73,0.63,0.97,0.87,0.0,8.67,1.77,34.51
+EOG,S&P 500,"EOG Resources, Inc.",Energy,106.97,105.12,1.73,0.85,0.99,1.0,3.81,10.62,2.58,58.4
+LMT,S&P 500,Lockheed Martin Corporation,Industrials,460.78,453.1,1.67,-1.6,1.51,1.27,2.99,25.64,1.47,107.58
+NI,S&P 500,NiSource Inc.,Utilities,42.78,42.09,1.61,0.9,1.84,1.42,2.62,22.52,3.2,20.24
+CCI,S&P 500,Crown Castle Inc.,Real Estate,90.01,88.71,1.44,-0.12,1.2,1.08,4.72,33.59,6.11,39.2
+ED,S&P 500,"Consolidated Edison, Inc.",Utilities,100.16,98.76,1.4,-0.78,1.92,1.85,3.39,17.51,2.18,36.15
+EVRG,S&P 500,"Evergy, Inc.",Utilities,75.85,74.8,1.39,1.1,1.27,1.07,3.67,20.78,2.97,17.46
+COP,S&P 500,ConocoPhillips,Energy,87.37,86.2,1.34,-0.11,1.43,1.04,3.85,12.34,1.78,109.12
+DUK,S&P 500,Duke Energy Corporation,Utilities,122.8,121.45,1.1,0.21,1.67,1.22,3.47,19.34,3.06,95.5
+WTW,S&P 500,Willis Towers Watson Public Limited Comp,Financial Services,315.05,311.96,0.98,0.05,1.3,1.05,1.17,15.08,3.13,30.73
+AEP,"S&P 500, NASDAQ 100","American Electric Power Company, Inc.",Utilities,120.84,120.05,0.65,-0.05,0.98,0.91,3.14,17.69,3.04,64.68
+DAY,S&P 500,Dayforce Inc,Technology,68.85,68.4,0.65,-0.03,0.66,0.77,0.0,31.15,5.82,11.02
+SBAC,S&P 500,SBA Communications Corporation,Real Estate,195.02,194.35,0.34,-0.12,1.52,1.32,2.28,24.5,7.45,20.78
+K,S&P 500,Kellanova,Consumer Defensive,83.45,83.34,0.13,0.06,2.42,1.99,2.78,22.8,2.29,29.03
+EQIX,S&P 500,"Equinix, Inc.",Real Estate,754.68,,,0.25,0.88,1.05,2.49,69.43,8.16,74.1
+AFL,S&P 500,Aflac Incorporated,Financial Services,110.98,,,0.39,1.02,1.06,2.2,14.58,3.35,59.36
+MPC,S&P 500,Marathon Petroleum Corporation,Energy,190.62,,,1.46,0.64,0.89,2.1,20.28,0.43,57.95
+TEL,S&P 500,TE Connectivity plc,Technology,218.93,,,2.07,0.67,1.24,1.3,35.6,3.74,64.49
+MKTX,S&P 500,MarketAxess Holdings Inc.,Financial Services,161.72,,,0.02,0.62,0.95,1.88,27.46,7.2,6.04

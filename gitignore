@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output Files (don't commit scanner results)
+psar_buy_signals_*.xlsx
+psar_buy_signals_*.csv
+
+# Configuration (if contains sensitive data)
+ibd_config.py
+google_credentials.json
+token.pickle
+folder_id.txt
+credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: Keep IBD list CSV files in repo
+# Uncomment these if you DON'T want to commit the CSV files:
+# ibd_50.csv
+# ibd_big_cap_20.csv
+# ibd_ipo_leaders.csv
+# ibd_stock_spotlight.csv
+# ibd_sector_leaders.csv
